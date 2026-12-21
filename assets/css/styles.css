@@ -252,7 +252,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 .envelope.is-opening { animation: none; }
 .envelope.is-opening .envelope__flap { transform: rotateX(180deg); opacity: 0.35; }
 .envelope.is-opening .envelope__seal { opacity: 0; transform: translate(-50%, -50%) scale(0.45) rotate(25deg); animation: none; }
-.envelope.is-opening .envelope__letter { transform: translateY(-118px); }
+.envelope.is-opening .envelope__letter { z-index: 4; transform: translateY(-118px); }
 .envelope.is-opening .butterfly--one { animation: butterfly-one 2.1s ease-out forwards; }
 .envelope.is-opening .butterfly--two { animation: butterfly-two 2.15s 0.1s ease-out forwards; }
 .envelope.is-opening .butterfly--three { animation: butterfly-three 2.25s 0.2s ease-out forwards; }
