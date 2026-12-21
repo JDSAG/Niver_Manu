@@ -19,10 +19,11 @@ Convite digital responsivo, com identidade visual escura em tons de roxo e lilá
 - HTML semântico
 - CSS responsivo e animações
 - JavaScript puro com ES Modules
-- Google Apps Script + Google Sheets para confirmação de presença
+- Google Forms incorporado para confirmação de presença
+- Google Sheets para armazenar e acompanhar as respostas
 - Hospedagem estática planejada na Netlify
 
-Não utiliza React, Vite, bundler ou backend próprio.
+Não utiliza React, Vite, bundler, Apps Script ou backend próprio.
 
 ## Estrutura
 
@@ -33,11 +34,9 @@ Niver_Manu/
 │   ├── css/
 │   │   └── styles.css
 │   └── js/
-│       ├── config.js
 │       ├── main.js
 │       ├── envelope.js
-│       ├── presents.js
-│       └── rsvp.js
+│       └── presents.js
 ├── .gitignore
 └── README.md
 ```
@@ -48,11 +47,15 @@ Como o projeto usa módulos JavaScript, execute-o por um servidor HTTP local. Um
 
 ## Confirmação de presença
 
-O formulário envia apenas o nome do convidado para um endpoint público do Google Apps Script. Após publicar o Apps Script como Web App, configure a URL em:
+A seção **Confirmar presença** incorpora o Google Forms:
 
-`assets/js/config.js`
+[MANU 3.0 — Confirmação de presença](https://forms.gle/GiNrfZpAq4XgewuK7)
 
-A planilha deve registrar o nome e a data/hora do envio. O endpoint deve validar e limitar os dados recebidos; a URL pública não é um segredo.
+Há também um link alternativo para abrir o formulário em outra aba, caso o navegador não consiga exibi-lo dentro do convite.
+
+As respostas devem ser vinculadas ao Google Sheets pelo próprio Google Forms, em **Respostas → Vincular ao Planilhas Google**. O formulário e a planilha podem ser compartilhados com a Manu separadamente, concedendo a ela acesso de colaboradora/editora.
+
+O site não precisa de endpoint, credenciais ou código de backend para receber as respostas.
 
 ## Publicação
 
