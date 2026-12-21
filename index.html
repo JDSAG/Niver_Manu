@@ -239,20 +239,23 @@
           <button class="back-button" type="button" data-back-menu>← VOLTAR AO CONVITE</button>
           <p class="panel-eyebrow">VAI SER BOM TER VOCÊ LÁ</p>
           <h2 id="rsvp-title">Você vem? <em>💜</em></h2>
-          <p class="panel-intro">Deixa seu nome aqui para confirmar sua presença na comemoração.</p>
+          <p class="panel-intro">Deixa seu nome para confirmar sua presença. É rapidinho! 🦋</p>
 
-          <form class="rsvp-form" id="rsvp-form">
-            <label for="guest-name">Seu nome</label>
-            <input id="guest-name" name="name" type="text" autocomplete="name" maxlength="100" placeholder="Como podemos te identificar?" required>
+          <div class="rsvp-embed">
+            <iframe
+              title="Formulário de confirmação de presença — MANU 3.0"
+              src="https://forms.gle/GiNrfZpAq4XgewuK7"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+          </div>
 
-            <div class="rsvp-form__honeypot" aria-hidden="true">
-              <label for="website">Não preencha este campo</label>
-              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
-            </div>
-
-            <button class="button button--primary" id="rsvp-submit" type="submit">CONFIRMAR PRESENÇA <span aria-hidden="true">♡</span></button>
-            <p class="form-message" id="rsvp-message" role="status" aria-live="polite"></p>
-          </form>
+          <p class="rsvp-fallback">
+            O formulário não apareceu?
+            <a href="https://forms.gle/GiNrfZpAq4XgewuK7" target="_blank" rel="noopener noreferrer">
+              Abrir confirmação em outra aba ↗
+            </a>
+          </p>
         </section>
 
         <footer class="dialog-footer">
