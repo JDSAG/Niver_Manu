@@ -5,13 +5,18 @@ export function initMemories() {
   if (!stage || !button) return;
 
   button.addEventListener("click", () => {
-    stage.classList.remove("is-developed", "is-flashing");
-    void stage.offsetWidth;
+    if (stage.classList.contains("is-developed")) return;
+
+    button.disabled = true;
+    button.textContent = "REVELANDO A LEMBRANÇA...";
+
     stage.classList.add("is-flashing");
 
     window.setTimeout(() => {
       stage.classList.add("is-developed");
       stage.classList.remove("is-flashing");
-    }, 260);
+      button.textContent = "LEMBRANÇA REVELADA ✧";
+      button.disabled = false;
+    }, 420);
   });
 }
