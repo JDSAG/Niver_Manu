@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#17101f">
+  <meta name="theme-color" content="#1b1320">
   <meta name="description" content="Um convite especial para celebrar os 30 anos da Manu. MANU 3.0 — A bagaceira continua!">
   <title>MANU 3.0 — A bagaceira continua!</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,163 +15,227 @@
 <body>
   <div class="ambient ambient--one" aria-hidden="true"></div>
   <div class="ambient ambient--two" aria-hidden="true"></div>
+  <div class="ambient ambient--three" aria-hidden="true"></div>
 
-  <main class="page-shell">
-    <header class="site-heading">
-      <p class="site-heading__topline"><span>CONVITE DE ANIVERSÁRIO</span><i aria-hidden="true">✳</i><span>12.01.27</span></p>
-      <h1>MANU <span class="site-heading__age">3.0</span></h1>
-      <p class="site-heading__subtitle">A bagaceira continua!</p>
-      <p class="site-heading__note">três décadas, mil histórias e você nessa comigo</p>
-    </header>
+  <main class="cover-screen" id="cover-screen">
+    <p class="cover-screen__eyebrow">um convite chegou para você</p>
 
-    <section class="opening-stage" aria-labelledby="opening-title">
-      <div class="opening-stage__intro">
-        <p id="opening-title">Psiu... essa cartinha é sua!</p>
-        <span>Abre com carinho. Tem festa chegando. 💜</span>
+    <div class="envelope" id="envelope">
+      <div class="envelope__back">
+        <span class="envelope__back-title">MANU <i>3.0</i></span>
+        <span class="envelope__back-subtitle">a bagaceira continua!</span>
       </div>
-
-      <figure class="opening-photo">
-        <a href="https://unsplash.com/photos/painted-lady-butterfly-on-purple-salvia-R0PjjzRWWf8" target="_blank" rel="noopener noreferrer" aria-label="Ver fotografia original no Unsplash">
-          <img src="https://images.unsplash.com/photo-1789955190472-c3731db13c5b?auto=format&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" alt="Borboleta pousada sobre uma flor roxa, fotografada contra um fundo escuro" fetchpriority="high">
-        </a>
-        <figcaption><span>um detalhe bonito da natureza</span><a href="https://unsplash.com/@dmytrokoplyk" target="_blank" rel="noopener noreferrer">foto: Dmytro Koplyk / Unsplash</a></figcaption>
-      </figure>
-
-      <div class="envelope" id="envelope">
-        <div class="envelope__back"></div>
-        <div class="envelope__letter">
-          <span class="envelope__letter-mark">M</span>
-          <span class="envelope__letter-copy">um convite<br>para celebrar</span>
-        </div>
-        <div class="envelope__flap"></div>
-        <div class="envelope__front"></div>
-        <button class="envelope__seal" id="envelope-seal" type="button" aria-label="Abrir o convite pelo selo">
-          <span>30</span>
-        </button>
-        <span class="butterfly butterfly--one" aria-hidden="true">🦋</span>
-        <span class="butterfly butterfly--two" aria-hidden="true">🦋</span>
-        <span class="butterfly butterfly--three" aria-hidden="true">🦋</span>
+      <div class="envelope__letter">
+        <span class="envelope__letter-small">VOCÊ ESTÁ CONVIDADO(A)</span>
+        <span class="envelope__letter-mark">Manu <i>3.0</i></span>
+        <span class="envelope__letter-copy">uma noite para celebrar<br>histórias e boas companhias</span>
+        <span class="envelope__letter-date">12 · 01 · 2027</span>
       </div>
-
-      <button class="button button--primary opening-stage__button" id="open-invite" type="button">
-        ABRIR CONVITE <span aria-hidden="true">↗</span>
+      <div class="envelope__flap"></div>
+      <div class="envelope__front"></div>
+      <button class="envelope__seal" id="envelope-seal" type="button" aria-label="Romper o selo e abrir o convite">
+        <span>30</span>
       </button>
-      <p class="opening-stage__hint">Toque no selo ou no botão para abrir.</p>
-    </section>
+      <span class="butterfly butterfly--one" aria-hidden="true">🦋</span>
+      <span class="butterfly butterfly--two" aria-hidden="true">🦋</span>
+      <span class="butterfly butterfly--three" aria-hidden="true">🦋</span>
+    </div>
 
-    <section class="invitation" id="invitation" aria-labelledby="invitation-title" hidden>
-      <div class="invitation__ornament" aria-hidden="true">✦</div>
-      <p class="eyebrow">VOCÊ FAZ PARTE DESSA HISTÓRIA</p>
-      <h2 id="invitation-title">A bagaceira<br><em>continua!</em></h2>
-
-      <div class="invitation__message">
-        <p>Três décadas de histórias, encontros, gargalhadas, aventuras, mudanças e muita bagaceira!</p>
-        <p>E se tem uma coisa que não mudou foi a minha vontade de celebrar a vida e reunir gente querida.</p>
-        <p>No dia 12 de janeiro, completo 30 anos e quero comemorar essa chegada de um jeito muito especial: cercada de pessoas que fazem ou fizeram parte da minha história.</p>
-        <p>Prepare o sorriso, a disposição e a energia, porque essa nova versão vem com tudo!</p>
-        <p>Venha celebrar comigo nesse dia tão especial para mim! 💜</p>
-        <p>Afinal, são 3.0 da Manu! Três décadas de muitas histórias pra contar e você fez parte dessa bagaceira! 🦋✨</p>
-      </div>
-
-      <div class="section-divider" aria-hidden="true"><span>🦋</span></div>
-
-      <section class="event-details" aria-labelledby="event-title">
-        <p class="eyebrow">ANOTA AÍ</p>
-        <h3 id="event-title">Nosso encontro</h3>
-        <div class="event-details__grid">
-          <article class="detail-card">
-            <span class="detail-card__icon" aria-hidden="true">◷</span>
-            <p class="detail-card__label">DATA E HORÁRIO</p>
-            <p class="detail-card__value">12 de janeiro de 2027</p>
-            <p class="detail-card__note">Terça-feira, às 19h</p>
-          </article>
-          <article class="detail-card">
-            <span class="detail-card__icon" aria-hidden="true">⌖</span>
-            <p class="detail-card__label">LOCAL</p>
-            <p class="detail-card__value">Brayan Burger</p>
-            <p class="detail-card__note">Unidade Jóquei</p>
-            <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Brayan+Burger+Unidade+J%C3%B3quei%2C+Avenida+Lineu+Machado%2C+330%2C+Fortaleza%2C+CE" target="_blank" rel="noopener noreferrer">Ver no Google Maps ↗</a>
-          </article>
-        </div>
-      </section>
-
-      <aside class="consumption-note">
-        <span aria-hidden="true">🍔</span>
-        <div>
-          <h3>Sobre o cardápio</h3>
-          <p>Além dos doces disponibilizados para a comemoração, os convidados poderão escolher e pedir os itens disponíveis no cardápio do restaurante. <strong>Cada convidado será responsável pelo pagamento do próprio consumo.</strong> Não existe valor fixo por pessoa.</p>
-        </div>
-      </aside>
-
-      <section class="presents-section" aria-labelledby="presents-title">
-        <p class="eyebrow">UM MIMO PRA MANU?</p>
-        <h3 id="presents-title">Sugestões de presentinhos</h3>
-        <p class="section-intro">Está sem ideias? Separei algumas inspirações para ajudar na escolha. 💜</p>
-
-        <div class="present-list">
-          <details class="present-item">
-            <summary><span class="present-item__icon">🦋</span><span>Borboletas</span><span class="present-item__chevron">+</span></summary>
-            <p>Acessórios, objetos decorativos e itens com essa temática.</p>
-          </details>
-          <details class="present-item">
-            <summary><span class="present-item__icon">🎸</span><span>Música e cultura pop</span><span class="present-item__chevron">+</span></summary>
-            <p>Madonna, camisetas de bandas e artistas, além de referências ao rock.</p>
-          </details>
-          <details class="present-item">
-            <summary><span class="present-item__icon">🏍️</span><span>Universo das motos</span><span class="present-item__chevron">+</span></summary>
-            <p>Miniaturas, acessórios e itens de motociclismo.</p>
-          </details>
-          <details class="present-item">
-            <summary><span class="present-item__icon">💍</span><span>Acessórios</span><span class="present-item__chevron">+</span></summary>
-            <p>Brincos, anéis, colares e pulseiras em prata.</p>
-          </details>
-          <details class="present-item">
-            <summary><span class="present-item__icon">🧴</span><span>Autocuidado</span><span class="present-item__chevron">+</span></summary>
-            <p>Perfumes, hidratantes e produtos de beleza.</p>
-          </details>
-          <details class="present-item">
-            <summary><span class="present-item__icon">👜</span><span>Estilo urbano</span><span class="present-item__chevron">+</span></summary>
-            <p>Roupas, bolsas e carteiras.</p>
-          </details>
-          <details class="present-item">
-            <summary><span class="present-item__icon">🩴</span><span>Calçados</span><span class="present-item__chevron">+</span></summary>
-            <p>Rasteirinhas fechadas, chinelos e sandálias.</p>
-          </details>
-          <details class="present-item">
-            <summary><span class="present-item__icon">🪞</span><span>Quarto e decoração</span><span class="present-item__chevron">+</span></summary>
-            <p>Luminárias, quadros, espelhos, almofadas, organizadores e objetos decorativos.</p>
-          </details>
-          <details class="present-item">
-            <summary><span class="present-item__icon">☕</span><span>Utilidades para o dia a dia</span><span class="present-item__chevron">+</span></summary>
-            <p>Copos e garrafas térmicas, canecas, nécessaires, bolsas organizadoras e acessórios úteis.</p>
-          </details>
-          <details class="present-item">
-            <summary><span class="present-item__icon">🍫</span><span>Mimos especiais</span><span class="present-item__chevron">+</span></summary>
-            <p>Chocolates e outras surpresinhas.</p>
-          </details>
-        </div>
-
-        <p class="presents-section__closing">São apenas sugestões para ajudar na escolha. Fiquem à vontade para usar a criatividade! O mais importante é ter vocês comigo celebrando meus 30 anos. A presença e o carinho de cada um já são presentes especiais! 💜</p>
-      </section>
-
-      <section class="rsvp-section" aria-labelledby="rsvp-title">
-        <div class="rsvp-section__ornament" aria-hidden="true">✧</div>
-        <p class="eyebrow">VAMOS NESSA?</p>
-        <h3 id="rsvp-title">Confirme sua presença</h3>
-        <p class="section-intro">Quero saber que você vem celebrar comigo!</p>
-        <form class="rsvp-form" id="rsvp-form">
-          <label for="guest-name">Seu nome</label>
-          <input id="guest-name" name="name" type="text" autocomplete="name" maxlength="100" placeholder="Como podemos te identificar?" required>
-          <button class="button button--primary" id="rsvp-submit" type="submit">CONFIRMAR PRESENÇA <span aria-hidden="true">♡</span></button>
-          <p class="form-message" id="rsvp-message" role="status" aria-live="polite"></p>
-        </form>
-      </section>
-
-      <footer class="site-footer">
-        <p>Com carinho, Manu 💜</p>
-        <span>MANU 3.0 · A BAGACEIRA CONTINUA 🦋</span>
-      </footer>
-    </section>
+    <button class="button button--primary opening-stage__button" id="open-invite" type="button">
+      ABRIR CONVITE <span aria-hidden="true">↗</span>
+    </button>
+    <p class="cover-screen__hint">toque no selo ou no botão para abrir</p>
   </main>
+
+  <section class="invite-overlay" id="invite-overlay" hidden aria-hidden="true">
+    <div class="invite-overlay__backdrop" aria-hidden="true"></div>
+
+    <div class="invite-dialog" id="invite-dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title" tabindex="-1">
+      <button class="dialog-close" id="close-invite" type="button" aria-label="Fechar convite">×</button>
+
+      <div class="dialog-scroll">
+        <header class="dialog-header">
+          <figure class="dialog-photo">
+            <img
+              src="https://images.unsplash.com/photo-1789955190472-c3731db13c5b?auto=format&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=500"
+              alt="Borboleta pousada sobre uma flor roxa"
+              loading="lazy">
+            <figcaption>um detalhe pra lembrar da Manu 🦋</figcaption>
+          </figure>
+
+          <p class="dialog-header__eyebrow">VOCÊ FAZ PARTE DESSA HISTÓRIA</p>
+          <h1 id="dialog-title">MANU <span>3.0</span></h1>
+          <p class="dialog-header__script">A bagaceira continua!</p>
+          <p class="dialog-header__intro">Três décadas de histórias — e ainda tem muita coisa boa pela frente.</p>
+        </header>
+
+        <div class="invite-menu" id="invite-menu">
+          <p class="menu-instruction">Por onde você quer começar?</p>
+
+          <nav class="menu-grid" aria-label="Seções do convite">
+            <button class="menu-card" type="button" data-open-panel="birthday">
+              <span class="menu-card__icon" aria-hidden="true">✧</span>
+              <span class="menu-card__text">
+                <strong>A comemoração</strong>
+                <small>Uma mensagem da Manu e os detalhes dos 30 anos.</small>
+              </span>
+              <span class="menu-card__arrow" aria-hidden="true">↗</span>
+            </button>
+
+            <button class="menu-card" type="button" data-open-panel="venue">
+              <span class="menu-card__icon" aria-hidden="true">⌖</span>
+              <span class="menu-card__text">
+                <strong>Local &amp; cardápio</strong>
+                <small>Onde vamos nos encontrar e como funciona o consumo.</small>
+              </span>
+              <span class="menu-card__arrow" aria-hidden="true">↗</span>
+            </button>
+
+            <button class="menu-card" type="button" data-open-panel="presents">
+              <span class="menu-card__icon" aria-hidden="true">♡</span>
+              <span class="menu-card__text">
+                <strong>Sugestões de presentes</strong>
+                <small>Algumas ideias de presentinhos para a Manu.</small>
+              </span>
+              <span class="menu-card__arrow" aria-hidden="true">↗</span>
+            </button>
+
+            <button class="menu-card menu-card--highlight" type="button" data-open-panel="rsvp">
+              <span class="menu-card__icon" aria-hidden="true">✉</span>
+              <span class="menu-card__text">
+                <strong>Confirmar presença</strong>
+                <small>Conta pra Manu que você vem celebrar!</small>
+              </span>
+              <span class="menu-card__arrow" aria-hidden="true">↗</span>
+            </button>
+          </nav>
+
+          <p class="menu-footnote">Escolha uma opção e fique à vontade. O convite é seu. 💜</p>
+        </div>
+
+        <section class="dialog-panel" id="panel-birthday" data-panel="birthday" aria-labelledby="birthday-title" hidden>
+          <button class="back-button" type="button" data-back-menu>← VOLTAR AO CONVITE</button>
+          <p class="panel-eyebrow">UM POUQUINHO SOBRE ESSA NOITE</p>
+          <h2 id="birthday-title">A bagaceira <em>continua!</em></h2>
+
+          <div class="birthday-copy">
+            <p class="birthday-copy__opening">Três décadas de histórias, encontros, gargalhadas, aventuras, mudanças e muita bagaceira!</p>
+            <p>E se tem uma coisa que não mudou foi a minha vontade de celebrar a vida e reunir gente querida.</p>
+            <p>No dia 12 de janeiro, completo 30 anos e quero comemorar essa chegada de um jeito muito especial: cercada de pessoas que fazem ou fizeram parte da minha história.</p>
+            <p>Prepare o sorriso, a disposição e a energia, porque essa nova versão vem com tudo!</p>
+            <p>Venha celebrar comigo nesse dia tão especial para mim! 💜</p>
+            <p>Afinal, são 3.0 da Manu! Três décadas de muitas histórias pra contar e você fez parte dessa bagaceira! 🦋✨</p>
+          </div>
+
+          <div class="birthday-signature">Com carinho, Manu <span>♡</span></div>
+        </section>
+
+        <section class="dialog-panel" id="panel-venue" data-panel="venue" aria-labelledby="venue-title" hidden>
+          <button class="back-button" type="button" data-back-menu>← VOLTAR AO CONVITE</button>
+          <p class="panel-eyebrow">JÁ SE PROGRAMA</p>
+          <h2 id="venue-title">Onde a gente <em>se encontra</em></h2>
+
+          <div class="event-ticket">
+            <div class="event-ticket__date">
+              <span>JAN</span>
+              <strong>12</strong>
+              <small>2027 · TERÇA</small>
+            </div>
+            <div class="event-ticket__time">
+              <span>VAMOS COMEÇAR ÀS</span>
+              <strong>19h</strong>
+            </div>
+          </div>
+
+          <article class="venue-card">
+            <span class="venue-card__eyebrow">NOSSO PONTO DE ENCONTRO</span>
+            <h3>Brayan Burger</h3>
+            <p class="venue-card__unit">Unidade Jóquei</p>
+            <p class="venue-card__address">Avenida Lineu Machado, 330<br>Jóquei Clube, Fortaleza – CE</p>
+            <a class="button button--secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Brayan+Burger+Unidade+J%C3%B3quei%2C+Avenida+Lineu+Machado%2C+330%2C+Fortaleza%2C+CE" target="_blank" rel="noopener noreferrer">VER COMO CHEGAR <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <aside class="consumption-note">
+            <span class="consumption-note__icon" aria-hidden="true">🍔</span>
+            <div>
+              <h3>Sobre o cardápio</h3>
+              <p>Além dos doces disponibilizados para a comemoração, os convidados poderão escolher e pedir os itens disponíveis no cardápio do restaurante. <strong>Cada convidado será responsável pelo pagamento do próprio consumo.</strong> Não existe valor fixo por pessoa.</p>
+            </div>
+          </aside>
+        </section>
+
+        <section class="dialog-panel" id="panel-presents" data-panel="presents" aria-labelledby="presents-title" hidden>
+          <button class="back-button" type="button" data-back-menu>← VOLTAR AO CONVITE</button>
+          <p class="panel-eyebrow">UM MIMO PRA MANU?</p>
+          <h2 id="presents-title">Sugestões de <em>presentinhos</em></h2>
+          <p class="panel-intro">Está sem ideias? Separei algumas inspirações para ajudar na escolha. 💜</p>
+
+          <div class="present-list">
+            <details class="present-item">
+              <summary><span class="present-item__icon">🦋</span><span>Borboletas</span><span class="present-item__chevron">+</span></summary>
+              <p>Acessórios, objetos decorativos e itens com essa temática.</p>
+            </details>
+            <details class="present-item">
+              <summary><span class="present-item__icon">🎸</span><span>Música e cultura pop</span><span class="present-item__chevron">+</span></summary>
+              <p>Madonna, camisetas de bandas e artistas, além de referências ao rock.</p>
+            </details>
+            <details class="present-item">
+              <summary><span class="present-item__icon">🏍️</span><span>Universo das motos</span><span class="present-item__chevron">+</span></summary>
+              <p>Miniaturas, acessórios e itens de motociclismo.</p>
+            </details>
+            <details class="present-item">
+              <summary><span class="present-item__icon">💍</span><span>Acessórios</span><span class="present-item__chevron">+</span></summary>
+              <p>Brincos, anéis, colares e pulseiras em prata.</p>
+            </details>
+            <details class="present-item">
+              <summary><span class="present-item__icon">🧴</span><span>Autocuidado</span><span class="present-item__chevron">+</span></summary>
+              <p>Perfumes, hidratantes e produtos de beleza.</p>
+            </details>
+            <details class="present-item">
+              <summary><span class="present-item__icon">👜</span><span>Estilo urbano</span><span class="present-item__chevron">+</span></summary>
+              <p>Roupas, bolsas e carteiras.</p>
+            </details>
+            <details class="present-item">
+              <summary><span class="present-item__icon">🩴</span><span>Calçados</span><span class="present-item__chevron">+</span></summary>
+              <p>Rasteirinhas fechadas, chinelos e sandálias.</p>
+            </details>
+            <details class="present-item">
+              <summary><span class="present-item__icon">🪞</span><span>Quarto e decoração</span><span class="present-item__chevron">+</span></summary>
+              <p>Luminárias, quadros, espelhos, almofadas, organizadores e objetos decorativos.</p>
+            </details>
+            <details class="present-item">
+              <summary><span class="present-item__icon">☕</span><span>Utilidades para o dia a dia</span><span class="present-item__chevron">+</span></summary>
+              <p>Copos e garrafas térmicas, canecas, nécessaires, bolsas organizadoras e acessórios úteis.</p>
+            </details>
+            <details class="present-item">
+              <summary><span class="present-item__icon">🍫</span><span>Mimos especiais</span><span class="present-item__chevron">+</span></summary>
+              <p>Chocolates e outras surpresinhas.</p>
+            </details>
+          </div>
+
+          <p class="presents-closing">São apenas sugestões para ajudar na escolha. Fiquem à vontade para usar a criatividade! O mais importante é ter vocês comigo celebrando meus 30 anos. A presença e o carinho de cada um já são presentes especiais! 💜</p>
+        </section>
+
+        <section class="dialog-panel" id="panel-rsvp" data-panel="rsvp" aria-labelledby="rsvp-title" hidden>
+          <button class="back-button" type="button" data-back-menu>← VOLTAR AO CONVITE</button>
+          <p class="panel-eyebrow">VAI SER BOM TER VOCÊ LÁ</p>
+          <h2 id="rsvp-title">Você vem? <em>💜</em></h2>
+          <p class="panel-intro">Deixa seu nome aqui para confirmar sua presença na comemoração.</p>
+
+          <form class="rsvp-form" id="rsvp-form">
+            <label for="guest-name">Seu nome</label>
+            <input id="guest-name" name="name" type="text" autocomplete="name" maxlength="100" placeholder="Como podemos te identificar?" required>
+            <button class="button button--primary" id="rsvp-submit" type="submit">CONFIRMAR PRESENÇA <span aria-hidden="true">♡</span></button>
+            <p class="form-message" id="rsvp-message" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+
+        <footer class="dialog-footer">
+          <span>12 · 01 · 2027</span>
+          <span>feito com carinho para você 🦋</span>
+        </footer>
+      </div>
+    </div>
+  </section>
 </body>
 </html>
