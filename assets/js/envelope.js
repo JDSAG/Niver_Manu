@@ -60,7 +60,11 @@ export function initEnvelope() {
     dialogScroll?.scrollTo({ top: 0, behavior: "smooth" });
 
     window.requestAnimationFrame(() => {
-      selectedPanel.querySelector("h2")?.focus();
+      const heading = selectedPanel.querySelector("h2");
+      if (heading) {
+        heading.tabIndex = -1;
+        heading.focus();
+      }
     });
   }
 
@@ -68,6 +72,7 @@ export function initEnvelope() {
     if (isOpening || !overlay.hidden) return;
     isOpening = true;
 
+    lastMenuButton = null;
     envelope.classList.add("is-opening");
     sealButton.disabled = true;
     openButton.disabled = true;
