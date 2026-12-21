@@ -410,6 +410,16 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
   font-weight: 600;
   text-align: center;
 }
+.dialog-photo figcaption a {
+  display: block;
+  margin-top: 2px;
+  color: #826e84;
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.45rem;
+  font-weight: 400;
+  text-decoration: none;
+}
+.dialog-photo figcaption a:hover { text-decoration: underline; }
 .menu-instruction {
   margin: 21px 0 13px;
   color: var(--muted);
