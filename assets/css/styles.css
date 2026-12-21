@@ -1290,3 +1290,49 @@ body {
 /* Substitui resíduos de rosa por lavanda fria e prata. */
 .menu-card--highlight { background: linear-gradient(115deg, rgba(130,85,194,.24), rgba(208,211,226,.075)); }
 .menu-card__icon { background: linear-gradient(145deg, rgba(151,103,216,.23), rgba(205,208,227,.07)); }
+
+
+/* Ajuste de legibilidade da seção de memórias em telas móveis. */
+.memories {
+  background:
+    radial-gradient(ellipse at 50% 8%, rgba(151, 103, 216, .24), transparent 68%),
+    linear-gradient(145deg, rgba(83, 56, 125, .22), rgba(35, 27, 53, .72));
+  border-color: rgba(207, 190, 239, .38);
+}
+.memories__eyebrow { color: #d7c4f6; }
+.memories__intro { color: #ded5ee; }
+.memories__note { color: #c4bad8; }
+.memory-camera {
+  border-color: #d1cbe4;
+  background: linear-gradient(145deg, #8d7ab0, #51416f 55%, #29213d);
+  box-shadow: 0 15px 28px rgba(0,0,0,.3), inset 0 1px 2px rgba(255,255,255,.4);
+}
+.memory-camera__flash { background: linear-gradient(145deg, #fff, #c9c4df); }
+.memory-camera__lens {
+  border-color: #c7c1dc;
+  background: radial-gradient(circle at 35% 30%, #aaa3c8, #403652 48%, #211a31 72%);
+}
+.memory-polaroid {
+  opacity: .82;
+  transform: translateY(8px) rotate(8deg) scale(.96);
+}
+.memory-polaroid__image {
+  background:
+    radial-gradient(circle at 72% 28%, rgba(232,225,255,.72), transparent 22%),
+    radial-gradient(circle at 28% 75%, rgba(160,126,211,.92), transparent 42%),
+    linear-gradient(145deg, #8b70b8, #42335f 70%);
+}
+.memory-polaroid__butterfly { filter: drop-shadow(0 2px 9px rgba(0,0,0,.4)); }
+.memory-stage.is-developed .memory-polaroid {
+  opacity: 1;
+  transform: translateY(-13px) rotate(5deg) scale(1);
+}
+.memories__button {
+  color: #f0e8ff;
+  border-color: rgba(211, 193, 244, .62);
+  background: linear-gradient(120deg, rgba(142, 94, 204, .3), rgba(194, 185, 222, .13));
+}
+.memories__button:hover { background: rgba(151, 103, 216, .3); }
+@media (max-width: 430px) {
+  .memory-stage { min-height: 238px; }
+}
