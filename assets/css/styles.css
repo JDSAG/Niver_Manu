@@ -876,3 +876,20 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 @media (prefers-reduced-motion: reduce) {
   .bg-butterfly { animation: none !important; opacity: 0.42; }
 }
+
+
+/* RSVP: campo-armadilha fora da área visível e mensagens de estado. */
+.rsvp-form__honeypot {
+  position: absolute !important;
+  left: -10000px !important;
+  top: auto !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+}
+
+.form-message--error { color: #efabb6; }
+.form-message--success { color: var(--purple-light); }
+.rsvp-form input:disabled { opacity: 0.72; cursor: not-allowed; }
