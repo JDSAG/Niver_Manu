@@ -1,0 +1,5 @@
+// URL pública do Google Apps Script publicado como Web App.
+// A URL não é um segredo. Não coloque credenciais ou tokens privados neste arquivo.
+export const CONFIG = {
+  APPS_SCRIPT_URL: "",
+};
