@@ -497,7 +497,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 
 .opening-photo {
   position: absolute;
-  z-index: 0;
+  z-index: 3;
   top: 22%;
   right: 5%;
   width: 150px;
@@ -725,9 +725,10 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
   .opening-stage__intro span { font-size: 0.68rem; }
 
   .opening-photo {
-    top: 19%;
+    top: 27%;
     right: -2px;
-    width: 105px;
+    z-index: 3;
+    width: 92px;
     padding: 6px 6px 10px;
   }
 
