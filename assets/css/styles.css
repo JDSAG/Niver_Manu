@@ -450,7 +450,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 }
 .menu-card--highlight {
   border-color: rgba(169, 178, 211, 0.38);
-  background: linear-gradient(115deg, rgba(169, 178, 211, 0.12), rgba(226, 185, 221, 0.055));
+  background: linear-gradient(115deg, rgba(169, 178, 211, 0.12), rgba(208, 211, 226, 0.075));
 }
 .menu-card__icon {
   display: grid;
@@ -461,7 +461,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
   border: 1px solid rgba(201, 194, 232, 0.22);
   border-radius: 12px;
   color: var(--purple-light);
-  background: rgba(226, 185, 221, 0.08);
+  background: rgba(151, 103, 216, 0.10);
   font-size: 1.08rem;
 }
 .menu-card__text { display: grid; gap: 6px; padding-top: 1px; }
