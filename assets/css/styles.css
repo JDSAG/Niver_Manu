@@ -1136,3 +1136,157 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 @media (prefers-reduced-motion: reduce) {
   .memory-stage.is-flashing::after { animation: none; opacity: 0; }
 }
+
+
+/* Direção visual revisada: roxo vivo, lilás luminoso e prata.
+   Mantém o fundo escuro, mas recupera energia e contraste de celebração. */
+:root {
+  --bg: #171027;
+  --bg-deep: #0c0815;
+  --surface: #281b3c;
+  --surface-soft: rgba(181, 145, 232, .09);
+  --text: #fbf9ff;
+  --muted: #c4bad8;
+  --muted-strong: #e8e0f5;
+  --purple: #a879ec;
+  --purple-light: #d2b8ff;
+  --silver: #d0d3e2;
+  --border: rgba(194, 171, 235, .28);
+}
+body {
+  background:
+    radial-gradient(ellipse at 13% 12%, rgba(119, 64, 190, .34), transparent 38%),
+    radial-gradient(ellipse at 88% 72%, rgba(85, 58, 157, .28), transparent 39%),
+    radial-gradient(ellipse at 50% 100%, rgba(65, 39, 112, .24), transparent 42%),
+    linear-gradient(145deg, #1b1030 0%, #151025 52%, #0c0815 100%);
+}
+.ambient { opacity: .22; filter: blur(95px); }
+.ambient--one { background: #9860e8; }
+.ambient--two { background: #7462d8; }
+.ambient--three { background: #c1b3f1; opacity: .10; }
+
+.cover-screen::before {
+  border-color: rgba(204, 183, 245, .16);
+  box-shadow: 0 0 70px rgba(130, 84, 202, .08);
+}
+.cover-screen::after { border-color: rgba(208, 211, 226, .11); }
+.cover-screen__eyebrow { color: #d5c6ec; }
+.cover-screen__hint { color: #bcb0d0; }
+
+.envelope { filter: drop-shadow(0 25px 35px rgba(5, 2, 13, .48)); }
+.envelope__back {
+  background:
+    repeating-linear-gradient(135deg, rgba(255,255,255,.035) 0 1px, transparent 1px 8px),
+    linear-gradient(145deg, #7650b5, #4b347b 76%);
+}
+.envelope__back-title i { color: #e0d2ff; }
+.envelope__back-subtitle { color: #e0d4f2; }
+.envelope__flap { background: linear-gradient(145deg, #b69aeb, #7050ad 72%); }
+.envelope__front {
+  background:
+    linear-gradient(145deg, transparent 49.5%, rgba(28, 13, 53, .18) 50%),
+    linear-gradient(145deg, #966ed2, #573a91);
+}
+.envelope__seal {
+  border-color: rgba(238, 239, 248, .86);
+  background:
+    radial-gradient(circle at 32% 24%, rgba(255,255,255,.52), transparent 32%),
+    linear-gradient(145deg, #e0e2ed 0%, #aaa9c4 38%, #71628f 78%, #51456d 100%);
+  box-shadow: 0 6px 20px rgba(8, 3, 18, .4), inset 0 1px 5px rgba(255,255,255,.55);
+}
+.envelope__seal span { color: #332449; text-shadow: 0 1px rgba(255,255,255,.35); }
+
+.button { border-color: rgba(218, 208, 241, .58); }
+.button--primary {
+  color: #211333;
+  background: linear-gradient(110deg, #e2d5ff 0%, #b99aef 52%, #d0c5e8 100%);
+  box-shadow: 0 8px 0 rgba(62, 37, 100, .5), 0 15px 30px rgba(12, 5, 25, .3);
+}
+.button--primary:hover {
+  box-shadow: 0 5px 0 rgba(62, 37, 100, .5), 0 13px 26px rgba(12, 5, 25, .34);
+}
+.button--secondary {
+  border-color: rgba(202, 185, 235, .48);
+  color: #ddcaff;
+  background: linear-gradient(120deg, rgba(139, 95, 207, .19), rgba(202, 207, 226, .07));
+}
+.button--secondary:hover { background: rgba(155, 112, 219, .22); }
+
+.invite-overlay__backdrop { background: rgba(8, 4, 16, .72); }
+.invite-dialog {
+  border-color: rgba(197, 174, 236, .38);
+  background:
+    radial-gradient(ellipse at 93% 2%, rgba(143, 94, 213, .24), transparent 37%),
+    radial-gradient(ellipse at 0% 100%, rgba(91, 64, 151, .16), transparent 43%),
+    linear-gradient(150deg, #302044 0%, #211630 58%, #171027 100%);
+  box-shadow: 0 30px 100px rgba(0,0,0,.54), inset 0 1px rgba(255,255,255,.10);
+}
+.dialog-header__eyebrow, .panel-eyebrow { color: #d5bfff; }
+.dialog-header h1 span { color: #d2d3e2; }
+.dialog-header__script { color: #c9a8fa; }
+.dialog-photo { border-color: rgba(222, 222, 237, .72); box-shadow: 5px 8px 22px rgba(5,2,12,.38); }
+.menu-card {
+  border-color: rgba(190, 163, 232, .25);
+  background: linear-gradient(135deg, rgba(136, 94, 190, .13), rgba(239,239,255,.035));
+}
+.menu-card:hover {
+  border-color: rgba(208, 188, 241, .62);
+  background: linear-gradient(135deg, rgba(144, 99, 207, .24), rgba(208, 211, 226, .08));
+  box-shadow: 0 12px 28px rgba(9, 4, 19, .24);
+}
+.menu-card--highlight {
+  border-color: rgba(205, 188, 239, .48);
+  background: linear-gradient(115deg, rgba(130, 85, 194, .25), rgba(208, 211, 226, .09));
+}
+.menu-card__icon {
+  border-color: rgba(203, 183, 237, .32);
+  color: #e0ceff;
+  background: linear-gradient(145deg, rgba(151, 103, 216, .25), rgba(205, 208, 227, .09));
+}
+.menu-card__arrow, .back-button { color: #d5bfff; }
+.dialog-close { border-color: rgba(205, 188, 239, .32); }
+.dialog-close:hover { background: rgba(157, 116, 216, .22); }
+
+.event-ticket, .present-item {
+  background: linear-gradient(135deg, rgba(139, 96, 194, .14), rgba(239,239,255,.035));
+}
+.event-ticket__date { background: rgba(144, 104, 203, .16); }
+.event-ticket__date strong { text-shadow: 0 0 24px rgba(176, 139, 235, .2); }
+.event-ticket__time strong { color: #d7c2ff; }
+.venue-card {
+  background:
+    radial-gradient(ellipse at 100% 0, rgba(146, 105, 209, .19), transparent 44%),
+    linear-gradient(145deg, rgba(139, 96, 194, .11), rgba(255,255,255,.025));
+}
+.consumption-note {
+  border-color: rgba(167, 135, 220, .34);
+  background: linear-gradient(120deg, rgba(128, 84, 189, .16), rgba(208, 211, 226, .055));
+}
+.present-item { border-color: rgba(190, 163, 232, .24); }
+.dialog-footer { color: #b9aecb; }
+
+/* A prata aparece como acabamento, não como cor dominante. */
+.dialog-header h1 span,
+.dialog-panel h2 em,
+.birthday-signature span,
+.event-ticket__date span,
+.venue-card__unit,
+.memories__eyebrow {
+  text-shadow: 0 0 18px rgba(205, 210, 232, .16);
+}
+.memories {
+  border-color: rgba(194, 171, 235, .3);
+  background:
+    radial-gradient(ellipse at 50% 0, rgba(137, 91, 203, .22), transparent 70%),
+    linear-gradient(145deg, rgba(126, 83, 181, .10), rgba(255,255,255,.025));
+}
+.memory-camera {
+  border-color: #c2c4d6;
+  background: linear-gradient(145deg, #77718e, #38304f 55%, #171321);
+  box-shadow: 0 15px 28px rgba(0,0,0,.4), inset 0 1px 1px rgba(255,255,255,.32);
+}
+.memory-polaroid { box-shadow: 0 16px 30px rgba(0,0,0,.38); }
+
+/* Substitui resíduos de rosa por lavanda fria e prata. */
+.menu-card--highlight { background: linear-gradient(115deg, rgba(130,85,194,.24), rgba(208,211,226,.075)); }
+.menu-card__icon { background: linear-gradient(145deg, rgba(151,103,216,.23), rgba(205,208,227,.07)); }
