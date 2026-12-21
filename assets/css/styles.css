@@ -615,20 +615,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 .present-item p { margin: 0; padding: 0 13px 14px 40px; color: var(--muted); font-size: 0.74rem; line-height: 1.6; }
 .presents-closing { margin: 20px 0 0; color: var(--muted-strong); font-size: 0.78rem; line-height: 1.7; }
 
-.rsvp-form { display: grid; max-width: 440px; gap: 11px; margin: 26px 0 0; }
-.rsvp-form label { color: var(--muted-strong); font-size: 0.77rem; font-weight: 600; }
-.rsvp-form input {
-  width: 100%;
-  min-height: 51px;
-  padding: 0 15px;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  color: var(--text);
-  background: rgba(255, 255, 255, 0.055);
-}
-.rsvp-form input::placeholder { color: #93839f; }
-.rsvp-form .button { width: 100%; margin-top: 5px; }
-.form-message { min-height: 1.4em; margin: 2px 0 0; color: var(--purple-light); font-size: 0.8rem; line-height: 1.5; }
 
 .dialog-footer {
   display: flex;
@@ -878,18 +864,38 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 }
 
 
-/* RSVP: campo-armadilha fora da área visível e mensagens de estado. */
-.rsvp-form__honeypot {
-  position: absolute !important;
-  left: -10000px !important;
-  top: auto !important;
-  width: 1px !important;
-  height: 1px !important;
-  overflow: hidden !important;
-  clip-path: inset(50%) !important;
-  white-space: nowrap !important;
+/* Google Forms incorporado na seção de confirmação. */
+.rsvp-embed {
+  width: 100%;
+  margin: 22px 0 0;
+  overflow: hidden;
+  border: 1px solid rgba(226, 185, 221, 0.22);
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
 }
+.rsvp-embed iframe {
+  display: block;
+  width: 100%;
+  height: 900px;
+  border: 0;
+  background: #fff;
+}
+.rsvp-fallback {
+  margin: 13px 0 0;
+  color: var(--muted);
+  font-size: 0.76rem;
+  line-height: 1.6;
+  text-align: center;
+}
+.rsvp-fallback a {
+  color: var(--purple-light);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.rsvp-fallback a:hover { color: #fff; }
 
-.form-message--error { color: #efabb6; }
-.form-message--success { color: var(--purple-light); }
-.rsvp-form input:disabled { opacity: 0.72; cursor: not-allowed; }
+@media (max-width: 620px) {
+  .rsvp-embed iframe { height: 1050px; }
+}
