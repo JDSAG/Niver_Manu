@@ -540,7 +540,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
   font-family: "Caveat", cursive;
   font-size: 1.65rem;
 }
-.birthday-signature span { color: var(--rose); }
+.birthday-signature span { color: var(--silver); }
 
 .event-ticket {
   display: flex;
@@ -562,7 +562,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
   border-right: 1px dashed rgba(201, 194, 232, 0.36);
   background: rgba(169, 178, 211, 0.09);
 }
-.event-ticket__date span { color: var(--rose); font-size: 0.62rem; font-weight: 700; letter-spacing: 0.2em; }
+.event-ticket__date span { color: var(--silver); font-size: 0.62rem; font-weight: 700; letter-spacing: 0.2em; }
 .event-ticket__date strong { color: var(--text); font-family: "Cormorant Garamond", serif; font-size: 3.2rem; line-height: 0.95; }
 .event-ticket__date small { margin-top: 4px; color: var(--muted); font-size: 0.54rem; letter-spacing: 0.1em; }
 .event-ticket__time { display: grid; gap: 4px; padding: 17px 24px; }
@@ -579,7 +579,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
 }
 .venue-card__eyebrow { color: var(--purple-light); font-size: 0.59rem; font-weight: 700; letter-spacing: 0.16em; }
 .venue-card h3 { margin: 9px 0 0; font-family: "Cormorant Garamond", serif; font-size: 2.1rem; font-weight: 600; }
-.venue-card__unit { margin: -2px 0 13px; color: var(--rose); font-family: "Caveat", cursive; font-size: 1.3rem; }
+.venue-card__unit { margin: -2px 0 13px; color: var(--silver); font-family: "Caveat", cursive; font-size: 1.3rem; }
 .venue-card__address { margin: 0 0 19px; color: var(--muted); font-size: 0.8rem; line-height: 1.7; }
 .consumption-note {
   display: flex;
